@@ -1,0 +1,54 @@
+/* PRODUCT TABLE */
+table {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(135deg, #212529, #343a40);
+    color: white;
+}
+
+thead th {
+    padding: 18px;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+tbody tr {
+    transition: all 0.25s ease-in-out;
+}
+
+tbody tr:hover {
+    background-color: #f1f5ff;
+    transform: scale(1.01);
+}
+
+tbody td {
+    padding: 16px;
+}
+
+/* Cards hover */
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+body {
+    background-image: url('../store/images/b.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.btn {
+    transition: all 0.25s ease-in-out;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}

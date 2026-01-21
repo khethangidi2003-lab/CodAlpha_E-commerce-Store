@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}Register | CodeAlpha Store{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-4 p-md-5">
+
+                <h3 class="text-center fw-bold mb-3">
+                    Create Account
+                </h3>
+
+                <p class="text-center text-muted mb-4">
+                    Join CodeAlpha Store to start shopping
+                </p>
+
+                <form method="post" novalidate>
+                    {% csrf_token %}
+
+                    <!-- FIRST NAME -->
+                    <div class="mb-3">
+                        <label class="form-label">First Name</label>
+                        <input
+                            type="text"
+                            name="first_name"
+                            class="form-control"
+                            placeholder="Enter your first name"
+                            required>
+                    </div>
+
+                    <!-- LAST NAME -->
+                    <div class="mb-3">
+                        <label class="form-label">Last Name</label>
+                        <input
+                            type="text"
+                            name="last_name"
+                            class="form-control"
+                            placeholder="Enter your surname"
+                            required>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input
+                            type="email"
+                            name="username"
+                            class="form-control"
+                            placeholder="you@example.com"
+                            required>
+                        <small class="text-muted">
+                            This will be used to log in
+                        </small>
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input
+                            type="password"
+                            name="password1"
+                            class="form-control"
+                            placeholder="Create a strong password"
+                            required>
+                    </div>
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="mb-4">
+                        <label class="form-label">Confirm Password</label>
+                        <input
+                            type="password"
+                            name="password2"
+                            class="form-control"
+                            placeholder="Repeat password"
+                            required>
+                    </div>
+
+                    <!-- SUBMIT -->
+                    <button type="submit"
+                            class="btn btn-success w-100 py-2 fw-semibold">
+                        Register
+                    </button>
+                </form>
+
+                <hr class="my-4">
+
+                <p class="text-center mb-0">
+                    Already have an account?
+                    <a href="{% url 'login' %}" class="fw-semibold">
+                        Login here
+                    </a>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
